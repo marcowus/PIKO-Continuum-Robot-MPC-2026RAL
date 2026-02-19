@@ -1,0 +1,3243 @@
+No GPU devices found - forcing CPU usage
+Available devices: [CpuDevice(id=0)]
+GPU not available, using CPU. Found 1 CPU device(s): [CpuDevice(id=0)]
+============================================================
+JAX DEVICE CONFIGURATION
+============================================================
+Available devices: [CpuDevice(id=0)]
+Default backend: cpu
+GPU not available, using CPU
+============================================================
+
+Simulation Parameters:
+  Time step (dt): 0.005s
+  Transitions (taus): 2
+  Maximum pressure: 65.0 kPa
+  Hold time: 2.0s
+
+Generating ramp-hold pressure sequence...
+Generated pressure sequence with 4103 time steps
+Total simulation time: 20.52s
+
+Simulating with manual parameters:
+  E: 11875040000.0
+  rho: 823699.5
+  L: 0.1993596
+  ux: 1.640484
+  uy: -2.121691
+  k1: 80.26306
+  k2: 70.11259
+  k3: 70.35667
+  c1: 0.01183499
+  c2: 0.00785597
+  c3: 0.007642034
+  b1: 0.0003003308
+  b2: 0.000310256
+  b3: 0.0002989365
+  l01: 0.09843773
+  l02: 0.08846369
+  l03: 0.0877288
+  mz0: -0.0007236826
+  A: 0.000173252
+
+Starting ramp-hold simulation...
+Using transition_steps = 10 for all pressure and xi_star ramping
+Starting ramp-hold simulation with 4103 time steps...
+Time step: 0.005s, Total simulation time: 20.52s
+Using transition_steps = 10 for all pressure and xi_star ramping
+Computing zero-pressure configuration for initial guess...
+Using target xi_star: ux=1.640484, uy=-2.121691
+JIT compilation time for compute_muscle_contributions: 0.0989s
+JIT compilation time for cosserat_muscle_ode: 0.1777s
+JIT compilation time for RK4_step: 0.1886s
+JIT compilation time for integrate_shape_scan: 0.2612s
+JIT compilation time for compute_single_muscle_length: 0.0126s
+JIT compilation time for shooting_residual_fused: 0.3296s
+Zero-pressure configuration computed:
+  Zero-pressure tip position: (-0.013884, -0.017834)
+  Initial tensions: [8.316143  7.8872004 7.5233088]
+Progress: 0/4103 steps (0.0%) - Elapsed: 0.0s
+
+Simulating step 1/4103 (FIRST STEP):
+  From pressure: [0. 0. 0.]
+  To target pressure: [0.04359113 0.04632224 0.05006115]
+  From xi_star: [0,0,0,0,0,1] to target: [1.640484,-2.121691,0,0,0,1]
+  Using n_steps = 10 for initial convergence
+
+Simulating step 2/4103:
+  From pressure: [0.04359113 0.04632224 0.05006115]
+  To target pressure: [0.08718226 0.09264448 0.1001223 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 3/4103:
+  From pressure: [0.08718225 0.09264448 0.1001223 ]
+  To target pressure: [0.13077338 0.13896673 0.15018345]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 4/4103:
+  From pressure: [0.13077338 0.13896672 0.15018345]
+  To target pressure: [0.17436451 0.18528897 0.2002446 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 5/4103:
+  From pressure: [0.1743645  0.18528897 0.2002446 ]
+  To target pressure: [0.21795564 0.23161121 0.25030575]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 6/4103:
+  From pressure: [0.21795563 0.2316112  0.25030574]
+  To target pressure: [0.26154677 0.27793345 0.3003669 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 7/4103:
+  From pressure: [0.26154676 0.27793345 0.3003669 ]
+  To target pressure: [0.3051379  0.32425569 0.35042805]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 8/4103:
+  From pressure: [0.3051379  0.3242557  0.35042804]
+  To target pressure: [0.34872902 0.37057793 0.4004892 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 9/4103:
+  From pressure: [0.348729   0.37057793 0.4004892 ]
+  To target pressure: [0.39232015 0.41690018 0.45055035]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 10/4103:
+  From pressure: [0.39232016 0.4169002  0.45055035]
+  To target pressure: [0.43591128 0.46322242 0.5006115 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 11/4103:
+  From pressure: [0.43591127 0.4632224  0.5006115 ]
+  To target pressure: [0.47950241 0.50954466 0.55067265]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 12/4103:
+  From pressure: [0.4795024  0.5095447  0.55067265]
+  To target pressure: [0.52309354 0.5558669  0.6007338 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 13/4103:
+  From pressure: [0.5230935 0.5558669 0.6007338]
+  To target pressure: [0.56668466 0.60218914 0.65079495]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 14/4103:
+  From pressure: [0.56668466 0.6021891  0.6507949 ]
+  To target pressure: [0.61027579 0.64851139 0.7008561 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 15/4103:
+  From pressure: [0.6102758 0.6485114 0.7008561]
+  To target pressure: [0.65386692 0.69483363 0.75091725]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 16/4103:
+  From pressure: [0.65386695 0.69483364 0.75091726]
+  To target pressure: [0.69745805 0.74115587 0.8009784 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 17/4103:
+  From pressure: [0.697458   0.74115586 0.8009784 ]
+  To target pressure: [0.74104918 0.78747811 0.85103955]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 18/4103:
+  From pressure: [0.7410492 0.7874781 0.8510395]
+  To target pressure: [0.7846403  0.83380035 0.9011007 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 19/4103:
+  From pressure: [0.7846403 0.8338004 0.9011007]
+  To target pressure: [0.82823143 0.88012259 0.95116185]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 20/4103:
+  From pressure: [0.82823145 0.8801226  0.95116186]
+  To target pressure: [0.87182256 0.92644484 1.001223  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 21/4103:
+  From pressure: [0.87182254 0.9264448  1.001223  ]
+  To target pressure: [0.91541369 0.97276708 1.05128415]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 22/4103:
+  From pressure: [0.9154137  0.97276706 1.0512842 ]
+  To target pressure: [0.95900482 1.01908932 1.1013453 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 23/4103:
+  From pressure: [0.9590048 1.0190893 1.1013453]
+  To target pressure: [1.00259594 1.06541156 1.15140645]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 24/4103:
+  From pressure: [1.0025959 1.0654116 1.1514064]
+  To target pressure: [1.04618707 1.1117338  1.2014676 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 25/4103:
+  From pressure: [1.046187  1.1117338 1.2014676]
+  To target pressure: [1.0897782  1.15805605 1.25152875]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 26/4103:
+  From pressure: [1.0897782 1.158056  1.2515287]
+  To target pressure: [1.13336933 1.20437829 1.3015899 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 27/4103:
+  From pressure: [1.1333693 1.2043782 1.3015898]
+  To target pressure: [1.17696045 1.25070053 1.35165105]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 28/4103:
+  From pressure: [1.1769605 1.2507005 1.3516511]
+  To target pressure: [1.22055158 1.29702277 1.4017122 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 29/4103:
+  From pressure: [1.2205516 1.2970228 1.4017122]
+  To target pressure: [1.26414271 1.34334501 1.45177335]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 30/4103:
+  From pressure: [1.2641428 1.343345  1.4517734]
+  To target pressure: [1.30773384 1.38966725 1.5018345 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 31/4103:
+  From pressure: [1.3077339 1.3896673 1.5018345]
+  To target pressure: [1.35132497 1.4359895  1.55189565]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 32/4103:
+  From pressure: [1.3513249 1.4359895 1.5518956]
+  To target pressure: [1.39491609 1.48231174 1.6019568 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 33/4103:
+  From pressure: [1.394916  1.4823117 1.6019568]
+  To target pressure: [1.43850722 1.52863398 1.65201795]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 34/4103:
+  From pressure: [1.4385072 1.528634  1.652018 ]
+  To target pressure: [1.48209835 1.57495622 1.7020791 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 35/4103:
+  From pressure: [1.4820983 1.5749562 1.702079 ]
+  To target pressure: [1.52568948 1.62127846 1.75214025]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 36/4103:
+  From pressure: [1.5256895 1.6212784 1.7521403]
+  To target pressure: [1.56928061 1.66760071 1.8022014 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 37/4103:
+  From pressure: [1.5692806 1.6676008 1.8022014]
+  To target pressure: [1.61287173 1.71392295 1.85226255]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 38/4103:
+  From pressure: [1.6128718 1.713923  1.8522625]
+  To target pressure: [1.65646286 1.76024519 1.9023237 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 39/4103:
+  From pressure: [1.6564629 1.7602452 1.9023237]
+  To target pressure: [1.70005399 1.80656743 1.95238485]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 40/4103:
+  From pressure: [1.700054  1.8065674 1.9523848]
+  To target pressure: [1.74364512 1.85288967 2.002446  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 41/4103:
+  From pressure: [1.7436451 1.8528897 2.002446 ]
+  To target pressure: [1.78723625 1.89921191 2.05250715]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 42/4103:
+  From pressure: [1.7872362 1.8992119 2.0525072]
+  To target pressure: [1.83082737 1.94553416 2.1025683 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 43/4103:
+  From pressure: [1.8308274 1.9455341 2.1025684]
+  To target pressure: [1.8744185  1.9918564  2.15262945]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 44/4103:
+  From pressure: [1.8744185 1.9918565 2.1526294]
+  To target pressure: [1.91800963 2.03817864 2.2026906 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 45/4103:
+  From pressure: [1.9180096 2.0381787 2.2026906]
+  To target pressure: [1.96160076 2.08450088 2.25275174]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 46/4103:
+  From pressure: [1.9616008 2.0845008 2.2527518]
+  To target pressure: [2.00519189 2.13082312 2.30281289]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 47/4103:
+  From pressure: [2.0051918 2.1308231 2.3028128]
+  To target pressure: [2.04878301 2.17714537 2.35287404]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 48/4103:
+  From pressure: [2.048783  2.1771455 2.352874 ]
+  To target pressure: [2.09237414 2.22346761 2.40293519]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 49/4103:
+  From pressure: [2.092374  2.2234676 2.4029353]
+  To target pressure: [2.13596527 2.26978985 2.45299634]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 50/4103:
+  From pressure: [2.1359653 2.26979   2.4529963]
+  To target pressure: [2.1795564  2.31611209 2.50305749]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 50/4103 steps (1.2%) - Elapsed: 95.3s
+
+Simulating step 51/4103:
+  From pressure: [2.1795564 2.316112  2.5030575]
+  To target pressure: [2.22314753 2.36243433 2.55311864]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 52/4103:
+  From pressure: [2.2231476 2.3624344 2.5531187]
+  To target pressure: [2.26673865 2.40875657 2.60317979]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 53/4103:
+  From pressure: [2.2667387 2.4087565 2.6031797]
+  To target pressure: [2.31032978 2.45507882 2.65324094]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 54/4103:
+  From pressure: [2.3103297 2.4550788 2.653241 ]
+  To target pressure: [2.35392091 2.50140106 2.70330209]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 55/4103:
+  From pressure: [2.353921  2.501401  2.7033021]
+  To target pressure: [2.39751204 2.5477233  2.75336324]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 56/4103:
+  From pressure: [2.397512  2.5477233 2.7533631]
+  To target pressure: [2.44110317 2.59404554 2.80342439]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 57/4103:
+  From pressure: [2.4411032 2.5940456 2.8034244]
+  To target pressure: [2.48469429 2.64036778 2.85348554]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 58/4103:
+  From pressure: [2.4846942 2.6403677 2.8534856]
+  To target pressure: [2.52828542 2.68669003 2.90354669]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 59/4103:
+  From pressure: [2.5282855 2.68669   2.9035468]
+  To target pressure: [2.57187655 2.73301227 2.95360784]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 60/4103:
+  From pressure: [2.5718765 2.7330122 2.9536078]
+  To target pressure: [2.61546768 2.77933451 3.00366899]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 61/4103:
+  From pressure: [2.6154678 2.7793345 3.003669 ]
+  To target pressure: [2.65905881 2.82565675 3.05373014]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 62/4103:
+  From pressure: [2.6590588 2.8256567 3.0537302]
+  To target pressure: [2.70264993 2.87197899 3.10379129]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 63/4103:
+  From pressure: [2.7026498 2.871979  3.1037912]
+  To target pressure: [2.74624106 2.91830123 3.15385244]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 64/4103:
+  From pressure: [2.746241  2.9183013 3.1538525]
+  To target pressure: [2.78983219 2.96462348 3.20391359]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 65/4103:
+  From pressure: [2.789832  2.9646235 3.2039137]
+  To target pressure: [2.83342332 3.01094572 3.25397474]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 66/4103:
+  From pressure: [2.8334234 3.0109458 3.2539747]
+  To target pressure: [2.87701445 3.05726796 3.30403589]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 67/4103:
+  From pressure: [2.8770144 3.057268  3.304036 ]
+  To target pressure: [2.92060557 3.1035902  3.35409704]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 68/4103:
+  From pressure: [2.9206057 3.1035903 3.3540971]
+  To target pressure: [2.9641967  3.14991244 3.40415819]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 69/4103:
+  From pressure: [2.9641967 3.1499124 3.404158 ]
+  To target pressure: [3.00778783 3.19623469 3.45421934]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 70/4103:
+  From pressure: [3.007788  3.1962347 3.4542193]
+  To target pressure: [3.05137896 3.24255693 3.50428049]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 71/4103:
+  From pressure: [3.051379  3.2425568 3.5042806]
+  To target pressure: [3.09497009 3.28887917 3.55434164]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 72/4103:
+  From pressure: [3.09497   3.2888792 3.5543416]
+  To target pressure: [3.13856121 3.33520141 3.60440279]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 73/4103:
+  From pressure: [3.1385612 3.3352015 3.6044028]
+  To target pressure: [3.18215234 3.38152365 3.65446394]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 74/4103:
+  From pressure: [3.1821523 3.3815236 3.654464 ]
+  To target pressure: [3.22574347 3.42784589 3.70452509]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 75/4103:
+  From pressure: [3.2257435 3.427846  3.704525 ]
+  To target pressure: [3.2693346  3.47416814 3.75458624]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 76/4103:
+  From pressure: [3.2693346 3.474168  3.7545862]
+  To target pressure: [3.31292573 3.52049038 3.80464739]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 77/4103:
+  From pressure: [3.3129258 3.5204904 3.8046474]
+  To target pressure: [3.35651685 3.56681262 3.85470854]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 78/4103:
+  From pressure: [3.3565168 3.5668125 3.8547084]
+  To target pressure: [3.40010798 3.61313486 3.90476969]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 79/4103:
+  From pressure: [3.400108  3.6131349 3.9047697]
+  To target pressure: [3.44369911 3.6594571  3.95483084]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 80/4103:
+  From pressure: [3.4436991 3.6594572 3.954831 ]
+  To target pressure: [3.48729024 3.70577935 4.00489199]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 81/4103:
+  From pressure: [3.4872901 3.7057793 4.004892 ]
+  To target pressure: [3.53088136 3.75210159 4.05495314]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 82/4103:
+  From pressure: [3.5308814 3.7521017 4.054953 ]
+  To target pressure: [3.57447249 3.79842383 4.10501429]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 83/4103:
+  From pressure: [3.5744724 3.7984238 4.1050143]
+  To target pressure: [3.61806362 3.84474607 4.15507544]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 84/4103:
+  From pressure: [3.6180637 3.844746  4.1550756]
+  To target pressure: [3.66165475 3.89106831 4.20513659]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 85/4103:
+  From pressure: [3.6616547 3.8910682 4.205137 ]
+  To target pressure: [3.70524588 3.93739055 4.25519774]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 86/4103:
+  From pressure: [3.705246  3.9373906 4.2551975]
+  To target pressure: [3.748837   3.9837128  4.30525889]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 87/4103:
+  From pressure: [3.748837  3.983713  4.3052588]
+  To target pressure: [3.79242813 4.03003504 4.35532004]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 88/4103:
+  From pressure: [3.792428 4.030035 4.35532 ]
+  To target pressure: [3.83601926 4.07635728 4.40538119]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 89/4103:
+  From pressure: [3.8360193 4.0763574 4.405381 ]
+  To target pressure: [3.87961039 4.12267952 4.45544234]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 90/4103:
+  From pressure: [3.8796103 4.1226797 4.4554424]
+  To target pressure: [3.92320152 4.16900176 4.50550349]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 91/4103:
+  From pressure: [3.9232016 4.1690016 4.5055037]
+  To target pressure: [3.96679264 4.21532401 4.55556464]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 92/4103:
+  From pressure: [3.9667926 4.215324  4.5555644]
+  To target pressure: [4.01038377 4.26164625 4.60562579]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 93/4103:
+  From pressure: [4.0103836 4.2616463 4.6056256]
+  To target pressure: [4.0539749  4.30796849 4.65568694]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 94/4103:
+  From pressure: [4.053975  4.3079686 4.655687 ]
+  To target pressure: [4.09756603 4.35429073 4.70574809]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 95/4103:
+  From pressure: [4.097566 4.354291 4.705748]
+  To target pressure: [4.14115716 4.40061297 4.75580924]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 96/4103:
+  From pressure: [4.141157  4.400613  4.7558093]
+  To target pressure: [4.18474828 4.44693521 4.80587039]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 97/4103:
+  From pressure: [4.184748  4.446935  4.8058705]
+  To target pressure: [4.22833941 4.49325746 4.85593154]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 98/4103:
+  From pressure: [4.228339  4.4932575 4.8559318]
+  To target pressure: [4.27193054 4.5395797  4.90599269]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 99/4103:
+  From pressure: [4.2719307 4.53958   4.9059925]
+  To target pressure: [4.31552167 4.58590194 4.95605384]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 100/4103:
+  From pressure: [4.3155217 4.5859017 4.9560537]
+  To target pressure: [4.3591128  4.63222418 5.00611499]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 100/4103 steps (2.4%) - Elapsed: 208.0s
+
+Simulating step 101/4103:
+  From pressure: [4.3591127 4.632224  5.006115 ]
+  To target pressure: [4.40270392 4.67854642 5.05617614]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 102/4103:
+  From pressure: [4.402704  4.6785464 5.056176 ]
+  To target pressure: [4.44629505 4.72486867 5.10623729]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 103/4103:
+  From pressure: [4.4462953 4.724869  5.1062374]
+  To target pressure: [4.48988618 4.77119091 5.15629844]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 104/4103:
+  From pressure: [4.4898863 4.771191  5.1562986]
+  To target pressure: [4.53347731 4.81751315 5.20635959]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 105/4103:
+  From pressure: [4.5334773 4.817513  5.2063594]
+  To target pressure: [4.57706844 4.86383539 5.25642074]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 106/4103:
+  From pressure: [4.5770683 4.8638353 5.2564206]
+  To target pressure: [4.62065956 4.91015763 5.30648189]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 107/4103:
+  From pressure: [4.6206594 4.9101577 5.306482 ]
+  To target pressure: [4.66425069 4.95647987 5.35654304]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 108/4103:
+  From pressure: [4.664251 4.95648  5.356543]
+  To target pressure: [4.70784182 5.00280212 5.40660419]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 109/4103:
+  From pressure: [4.707842  5.002802  5.4066043]
+  To target pressure: [4.75143295 5.04912436 5.45666534]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 110/4103:
+  From pressure: [4.751433  5.0491242 5.4566655]
+  To target pressure: [4.79502408 5.0954466  5.50672649]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 111/4103:
+  From pressure: [4.795024  5.0954466 5.5067263]
+  To target pressure: [4.8386152  5.14176884 5.55678764]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 112/4103:
+  From pressure: [4.8386154 5.141769  5.5567875]
+  To target pressure: [4.88220633 5.18809108 5.60684879]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 113/4103:
+  From pressure: [4.8822064 5.1880913 5.6068487]
+  To target pressure: [4.92579746 5.23441333 5.65690994]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 114/4103:
+  From pressure: [4.9257975 5.234413  5.65691  ]
+  To target pressure: [4.96938859 5.28073557 5.70697109]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 115/4103:
+  From pressure: [4.9693885 5.2807355 5.706971 ]
+  To target pressure: [5.01297972 5.32705781 5.75703224]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 116/4103:
+  From pressure: [5.0129795 5.327058  5.7570324]
+  To target pressure: [5.05657084 5.37338005 5.80709339]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 117/4103:
+  From pressure: [5.056571  5.37338   5.8070936]
+  To target pressure: [5.10016197 5.41970229 5.85715454]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 118/4103:
+  From pressure: [5.100162  5.4197025 5.8571544]
+  To target pressure: [5.1437531  5.46602453 5.90721569]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 119/4103:
+  From pressure: [5.143753  5.4660244 5.9072156]
+  To target pressure: [5.18734423 5.51234678 5.95727684]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 120/4103:
+  From pressure: [5.187344  5.5123467 5.957277 ]
+  To target pressure: [5.23093536 5.55866902 6.00733799]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 121/4103:
+  From pressure: [5.2309356 5.558669  6.007338 ]
+  To target pressure: [5.27452648 5.60499126 6.05739914]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 122/4103:
+  From pressure: [5.2745266 5.6049914 6.0573993]
+  To target pressure: [5.31811761 5.6513135  6.10746029]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 123/4103:
+  From pressure: [5.3181176 5.6513133 6.1074605]
+  To target pressure: [5.36170874 5.69763574 6.15752144]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 124/4103:
+  From pressure: [5.3617086 5.6976357 6.1575212]
+  To target pressure: [5.40529987 5.74395799 6.20758259]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 125/4103:
+  From pressure: [5.4052997 5.743958  6.2075825]
+  To target pressure: [5.448891   5.79028023 6.25764374]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 126/4103:
+  From pressure: [5.448891  5.7902803 6.2576437]
+  To target pressure: [5.49248212 5.83660247 6.30770489]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 127/4103:
+  From pressure: [5.492482  5.8366027 6.307705 ]
+  To target pressure: [5.53607325 5.88292471 6.35776604]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 128/4103:
+  From pressure: [5.536073  5.8829246 6.357766 ]
+  To target pressure: [5.57966438 5.92924695 6.40782719]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 129/4103:
+  From pressure: [5.579664  5.929247  6.4078274]
+  To target pressure: [5.62325551 5.97556919 6.45788834]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 130/4103:
+  From pressure: [5.6232557 5.9755692 6.457888 ]
+  To target pressure: [5.66684663 6.02189144 6.50794949]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 131/4103:
+  From pressure: [5.6668468 6.0218916 6.5079494]
+  To target pressure: [5.71043776 6.06821368 6.55801064]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 132/4103:
+  From pressure: [5.710438  6.0682135 6.5580106]
+  To target pressure: [5.75402889 6.11453592 6.60807179]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 133/4103:
+  From pressure: [5.754029 6.114536 6.608072]
+  To target pressure: [5.79762002 6.16085816 6.65813293]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 134/4103:
+  From pressure: [5.79762  6.160858 6.658133]
+  To target pressure: [5.84121115 6.2071804  6.70819408]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 135/4103:
+  From pressure: [5.8412113 6.2071805 6.7081943]
+  To target pressure: [5.88480227 6.25350265 6.75825523]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 136/4103:
+  From pressure: [5.8848023 6.253503  6.758255 ]
+  To target pressure: [5.9283934  6.29982489 6.80831638]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 137/4103:
+  From pressure: [5.9283934 6.2998247 6.808316 ]
+  To target pressure: [5.97198453 6.34614713 6.85837753]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 138/4103:
+  From pressure: [5.9719844 6.346147  6.8583775]
+  To target pressure: [6.01557566 6.39246937 6.90843868]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 139/4103:
+  From pressure: [6.015576  6.3924694 6.9084387]
+  To target pressure: [6.05916679 6.43879161 6.95849983]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 140/4103:
+  From pressure: [6.059167  6.4387918 6.9585   ]
+  To target pressure: [6.10275791 6.48511385 7.00856098]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 141/4103:
+  From pressure: [6.102758  6.4851136 7.008561 ]
+  To target pressure: [6.14634904 6.5314361  7.05862213]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 142/4103:
+  From pressure: [6.146349  6.531436  7.0586224]
+  To target pressure: [6.18994017 6.57775834 7.10868328]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 143/4103:
+  From pressure: [6.18994   6.5777583 7.108683 ]
+  To target pressure: [6.2335313  6.62408058 7.15874443]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 144/4103:
+  From pressure: [6.2335315 6.6240807 7.1587443]
+  To target pressure: [6.27712243 6.67040282 7.20880558]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 145/4103:
+  From pressure: [6.2771225 6.670403  7.2088056]
+  To target pressure: [6.32071355 6.71672506 7.25886673]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 146/4103:
+  From pressure: [6.3207135 6.716725  7.258867 ]
+  To target pressure: [6.36430468 6.76304731 7.30892788]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 147/4103:
+  From pressure: [6.3643045 6.763047  7.308928 ]
+  To target pressure: [6.40789581 6.80936955 7.35898903]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 148/4103:
+  From pressure: [6.407896  6.8093696 7.3589892]
+  To target pressure: [6.45148694 6.85569179 7.40905018]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 149/4103:
+  From pressure: [6.451487 6.855692 7.40905 ]
+  To target pressure: [6.49507807 6.90201403 7.45911133]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 150/4103:
+  From pressure: [6.495078  6.9020143 7.459111 ]
+  To target pressure: [6.53866919 6.94833627 7.50917248]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 150/4103 steps (3.7%) - Elapsed: 319.0s
+
+Simulating step 151/4103:
+  From pressure: [6.538669  6.948336  7.5091724]
+  To target pressure: [6.58226032 6.99465851 7.55923363]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 152/4103:
+  From pressure: [6.58226   6.9946585 7.5592337]
+  To target pressure: [6.62585145 7.04098076 7.60929478]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 153/4103:
+  From pressure: [6.6258516 7.040981  7.609295 ]
+  To target pressure: [6.66944258 7.087303   7.65935593]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 154/4103:
+  From pressure: [6.6694427 7.087303  7.659356 ]
+  To target pressure: [6.71303371 7.13362524 7.70941708]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 155/4103:
+  From pressure: [6.7130337 7.133625  7.709417 ]
+  To target pressure: [6.75662483 7.17994748 7.75947823]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 156/4103:
+  From pressure: [6.7566247 7.1799474 7.759478 ]
+  To target pressure: [6.80021596 7.22626972 7.80953938]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 157/4103:
+  From pressure: [6.800216  7.2262697 7.8095393]
+  To target pressure: [6.84380709 7.27259197 7.85960053]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 158/4103:
+  From pressure: [6.843807  7.272592  7.8596005]
+  To target pressure: [6.88739822 7.31891421 7.90966168]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 159/4103:
+  From pressure: [6.8873982 7.3189144 7.909662 ]
+  To target pressure: [6.93098935 7.36523645 7.95972283]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 160/4103:
+  From pressure: [6.9309893 7.3652363 7.959723 ]
+  To target pressure: [6.97458047 7.41155869 8.00978398]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 161/4103:
+  From pressure: [6.9745803 7.4115586 8.009784 ]
+  To target pressure: [7.0181716  7.45788093 8.05984513]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 162/4103:
+  From pressure: [7.018172 7.457881 8.059845]
+  To target pressure: [7.06176273 7.50420317 8.10990628]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 163/4103:
+  From pressure: [7.061763  7.5042033 8.109906 ]
+  To target pressure: [7.10535386 7.55052542 8.15996743]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 164/4103:
+  From pressure: [7.105354 7.550525 8.159967]
+  To target pressure: [7.14894499 7.59684766 8.21002858]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 165/4103:
+  From pressure: [7.148945  7.5968475 8.210029 ]
+  To target pressure: [7.19253611 7.6431699  8.26008973]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 166/4103:
+  From pressure: [7.192536 7.64317  8.26009 ]
+  To target pressure: [7.23612724 7.68949214 8.31015088]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 167/4103:
+  From pressure: [7.2361274 7.689492  8.310151 ]
+  To target pressure: [7.27971837 7.73581438 8.36021203]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 168/4103:
+  From pressure: [7.2797184 7.7358146 8.360212 ]
+  To target pressure: [7.3233095  7.78213663 8.41027318]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 169/4103:
+  From pressure: [7.3233094 7.7821364 8.410274 ]
+  To target pressure: [7.36690063 7.82845887 8.46033433]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 170/4103:
+  From pressure: [7.3669004 7.828459  8.460335 ]
+  To target pressure: [7.41049175 7.87478111 8.51039548]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 171/4103:
+  From pressure: [7.410492 7.874781 8.510395]
+  To target pressure: [7.45408288 7.92110335 8.56045663]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 172/4103:
+  From pressure: [7.454083  7.9211035 8.560456 ]
+  To target pressure: [7.49767401 7.96742559 8.61051778]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 173/4103:
+  From pressure: [7.497674  7.967426  8.6105175]
+  To target pressure: [7.54126514 8.01374783 8.66057893]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 174/4103:
+  From pressure: [7.541265 8.013748 8.660579]
+  To target pressure: [7.58485627 8.06007008 8.71064008]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 175/4103:
+  From pressure: [7.584856 8.06007  8.71064 ]
+  To target pressure: [7.62844739 8.10639232 8.76070123]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 176/4103:
+  From pressure: [7.6284475 8.106392  8.760701 ]
+  To target pressure: [7.67203852 8.15271456 8.81076238]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 177/4103:
+  From pressure: [7.6720386 8.152715  8.810762 ]
+  To target pressure: [7.71562965 8.1990368  8.86082353]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 178/4103:
+  From pressure: [7.7156296 8.199037  8.860824 ]
+  To target pressure: [7.75922078 8.24535904 8.91088468]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 179/4103:
+  From pressure: [7.7592206 8.245359  8.910885 ]
+  To target pressure: [7.80281191 8.29168129 8.96094583]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 180/4103:
+  From pressure: [7.802812 8.291681 8.960946]
+  To target pressure: [7.84640303 8.33800353 9.01100698]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 181/4103:
+  From pressure: [7.846403 8.338003 9.011007]
+  To target pressure: [7.88999416 8.38432577 9.06106813]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 182/4103:
+  From pressure: [7.889994 8.384326 9.061069]
+  To target pressure: [7.93358529 8.43064801 9.11112928]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 183/4103:
+  From pressure: [7.933585 8.430648 9.111129]
+  To target pressure: [7.97717642 8.47697025 9.16119043]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 184/4103:
+  From pressure: [7.977176 8.476971 9.16119 ]
+  To target pressure: [8.02076754 8.5232925  9.21125158]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 185/4103:
+  From pressure: [8.020767 8.523293 9.211251]
+  To target pressure: [8.06435867 8.56961474 9.26131273]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 186/4103:
+  From pressure: [8.064359  8.569614  9.2613125]
+  To target pressure: [8.1079498  8.61593698 9.31137388]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 187/4103:
+  From pressure: [8.10795  8.615937 9.311374]
+  To target pressure: [8.15154093 8.66225922 9.36143503]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 188/4103:
+  From pressure: [8.151541 8.662259 9.361435]
+  To target pressure: [8.19513206 8.70858146 9.41149618]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 189/4103:
+  From pressure: [8.195132 8.708582 9.411496]
+  To target pressure: [8.23872318 8.7549037  9.46155733]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 190/4103:
+  From pressure: [8.238723 8.754904 9.461557]
+  To target pressure: [8.28231431 8.80122595 9.51161848]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 191/4103:
+  From pressure: [8.282314 8.801226 9.511619]
+  To target pressure: [8.32590544 8.84754819 9.56167963]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 192/4103:
+  From pressure: [8.325906  8.8475485 9.56168  ]
+  To target pressure: [8.36949657 8.89387043 9.61174078]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 193/4103:
+  From pressure: [8.369496 8.89387  9.611741]
+  To target pressure: [8.4130877  8.94019267 9.66180193]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 194/4103:
+  From pressure: [8.413088 8.940192 9.661802]
+  To target pressure: [8.45667882 8.98651491 9.71186308]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 195/4103:
+  From pressure: [8.456678  8.986515  9.7118635]
+  To target pressure: [8.50026995 9.03283716 9.76192423]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 196/4103:
+  From pressure: [8.50027  9.032837 9.761924]
+  To target pressure: [8.54386108 9.0791594  9.81198538]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 197/4103:
+  From pressure: [8.543861 9.07916  9.811985]
+  To target pressure: [8.58745221 9.12548164 9.86204653]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 198/4103:
+  From pressure: [8.587452 9.125482 9.862046]
+  To target pressure: [8.63104334 9.17180388 9.91210768]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 199/4103:
+  From pressure: [8.631043 9.171803 9.912107]
+  To target pressure: [8.67463446 9.21812612 9.96216883]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 200/4103:
+  From pressure: [8.674635 9.218126 9.962169]
+  To target pressure: [ 8.71822559  9.26444836 10.01222998]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 200/4103 steps (4.9%) - Elapsed: 437.4s
+
+Simulating step 201/4103:
+  From pressure: [ 8.7182255  9.264448  10.01223  ]
+  To target pressure: [ 8.76181672  9.31077061 10.06229113]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 202/4103:
+  From pressure: [ 8.761817  9.310771 10.062291]
+  To target pressure: [ 8.80540785  9.35709285 10.11235228]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 203/4103:
+  From pressure: [ 8.805408  9.357093 10.112352]
+  To target pressure: [ 8.84899898  9.40341509 10.16241343]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 204/4103:
+  From pressure: [ 8.848999  9.403415 10.162414]
+  To target pressure: [ 8.8925901   9.44973733 10.21247458]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 205/4103:
+  From pressure: [ 8.8925905  9.449738  10.212475 ]
+  To target pressure: [ 8.93618123  9.49605957 10.26253573]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 206/4103:
+  From pressure: [ 8.936181  9.496059 10.262536]
+  To target pressure: [ 8.97977236  9.54238182 10.31259688]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 207/4103:
+  From pressure: [ 8.979773  9.542382 10.312597]
+  To target pressure: [ 9.02336349  9.58870406 10.36265803]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 208/4103:
+  From pressure: [ 9.023363   9.588704  10.3626585]
+  To target pressure: [ 9.06695462  9.6350263  10.41271918]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 209/4103:
+  From pressure: [ 9.066955  9.635026 10.412719]
+  To target pressure: [ 9.11054574  9.68134854 10.46278033]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 210/4103:
+  From pressure: [ 9.110546  9.681349 10.46278 ]
+  To target pressure: [ 9.15413687  9.72767078 10.51284148]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 211/4103:
+  From pressure: [ 9.154137  9.727671 10.512841]
+  To target pressure: [ 9.197728    9.77399302 10.56290263]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 212/4103:
+  From pressure: [ 9.197728   9.7739935 10.562902 ]
+  To target pressure: [ 9.24131913  9.82031527 10.61296378]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 213/4103:
+  From pressure: [ 9.241319  9.820315 10.612964]
+  To target pressure: [ 9.28491026  9.86663751 10.66302493]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 214/4103:
+  From pressure: [ 9.28491   9.866637 10.663025]
+  To target pressure: [ 9.32850138  9.91295975 10.71308608]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 215/4103:
+  From pressure: [ 9.328502  9.91296  10.713086]
+  To target pressure: [ 9.37209251  9.95928199 10.76314723]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 216/4103:
+  From pressure: [ 9.372092  9.959282 10.763147]
+  To target pressure: [ 9.41568364 10.00560423 10.81320838]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 217/4103:
+  From pressure: [ 9.415684 10.005604 10.813209]
+  To target pressure: [ 9.45927477 10.05192648 10.86326953]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 218/4103:
+  From pressure: [ 9.459274 10.051927 10.86327 ]
+  To target pressure: [ 9.5028659  10.09824872 10.91333068]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 219/4103:
+  From pressure: [ 9.502866  10.0982485 10.913331 ]
+  To target pressure: [ 9.54645702 10.14457096 10.96339183]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 220/4103:
+  From pressure: [ 9.546457 10.144571 10.963392]
+  To target pressure: [ 9.59004815 10.1908932  11.01345298]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 221/4103:
+  From pressure: [ 9.590048 10.190893 11.013453]
+  To target pressure: [ 9.63363928 10.23721544 11.06351413]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 222/4103:
+  From pressure: [ 9.633639 10.237215 11.063514]
+  To target pressure: [ 9.67723041 10.28353768 11.11357527]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 223/4103:
+  From pressure: [ 9.677231 10.283538 11.113575]
+  To target pressure: [ 9.72082154 10.32985993 11.16363642]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 224/4103:
+  From pressure: [ 9.720821 10.32986  11.163636]
+  To target pressure: [ 9.76441266 10.37618217 11.21369757]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 225/4103:
+  From pressure: [ 9.764413 10.376183 11.213697]
+  To target pressure: [ 9.80800379 10.42250441 11.26375872]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 226/4103:
+  From pressure: [ 9.808003 10.422504 11.263759]
+  To target pressure: [ 9.85159492 10.46882665 11.31381987]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 227/4103:
+  From pressure: [ 9.851595 10.468826 11.31382 ]
+  To target pressure: [ 9.89518605 10.51514889 11.36388102]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 228/4103:
+  From pressure: [ 9.895186 10.515149 11.363881]
+  To target pressure: [ 9.93877718 10.56147114 11.41394217]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 229/4103:
+  From pressure: [ 9.938777 10.561471 11.413942]
+  To target pressure: [ 9.9823683  10.60779338 11.46400332]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 230/4103:
+  From pressure: [ 9.982368 10.607794 11.464004]
+  To target pressure: [10.02595943 10.65411562 11.51406447]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 231/4103:
+  From pressure: [10.025959 10.654116 11.514065]
+  To target pressure: [10.06955056 10.70043786 11.56412562]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 232/4103:
+  From pressure: [10.0695505 10.700438  11.564126 ]
+  To target pressure: [10.11314169 10.7467601  11.61418677]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 233/4103:
+  From pressure: [10.113142 10.74676  11.614187]
+  To target pressure: [10.15673282 10.79308234 11.66424792]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 234/4103:
+  From pressure: [10.156733  10.793082  11.6642475]
+  To target pressure: [10.20032394 10.83940459 11.71430907]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 235/4103:
+  From pressure: [10.200324 10.839405 11.714309]
+  To target pressure: [10.24391507 10.88572683 11.76437022]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 236/4103:
+  From pressure: [10.243915 10.885727 11.76437 ]
+  To target pressure: [10.2875062  10.93204907 11.81443137]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 237/4103:
+  From pressure: [10.287506 10.932049 11.814431]
+  To target pressure: [10.33109733 10.97837131 11.86449252]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 238/4103:
+  From pressure: [10.331098 10.978372 11.864492]
+  To target pressure: [10.37468845 11.02469355 11.91455367]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 239/4103:
+  From pressure: [10.374688  11.0246935 11.914554 ]
+  To target pressure: [10.41827958 11.0710158  11.96461482]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 240/4103:
+  From pressure: [10.41828  11.071015 11.964615]
+  To target pressure: [10.46187071 11.11733804 12.01467597]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 241/4103:
+  From pressure: [10.461871 11.117338 12.014676]
+  To target pressure: [10.50546184 11.16366028 12.06473712]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 242/4103:
+  From pressure: [10.505462 11.16366  12.064737]
+  To target pressure: [10.54905297 11.20998252 12.11479827]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 243/4103:
+  From pressure: [10.549053 11.209983 12.114799]
+  To target pressure: [10.59264409 11.25630476 12.16485942]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 244/4103:
+  From pressure: [10.592644 11.256305 12.16486 ]
+  To target pressure: [10.63623522 11.302627   12.21492057]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 245/4103:
+  From pressure: [10.636235 11.302627 12.214921]
+  To target pressure: [10.67982635 11.34894925 12.26498172]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 246/4103:
+  From pressure: [10.679827 11.348949 12.264981]
+  To target pressure: [10.72341748 11.39527149 12.31504287]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 247/4103:
+  From pressure: [10.723417  11.395271  12.3150425]
+  To target pressure: [10.76700861 11.44159373 12.36510402]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 248/4103:
+  From pressure: [10.767009 11.441594 12.365104]
+  To target pressure: [10.81059973 11.48791597 12.41516517]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 249/4103:
+  From pressure: [10.810599 11.487916 12.415165]
+  To target pressure: [10.85419086 11.53423821 12.46522632]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 250/4103:
+  From pressure: [10.854191 11.534238 12.465226]
+  To target pressure: [10.89778199 11.58056046 12.51528747]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 250/4103 steps (6.1%) - Elapsed: 530.0s
+
+Simulating step 251/4103:
+  From pressure: [10.897782 11.580561 12.515287]
+  To target pressure: [10.94137312 11.6268827  12.56534862]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 252/4103:
+  From pressure: [10.941373 11.626883 12.565349]
+  To target pressure: [10.98496425 11.67320494 12.61540977]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 253/4103:
+  From pressure: [10.984964 11.673205 12.61541 ]
+  To target pressure: [11.02855537 11.71952718 12.66547092]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 254/4103:
+  From pressure: [11.028555 11.719527 12.665471]
+  To target pressure: [11.0721465  11.76584942 12.71553207]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 255/4103:
+  From pressure: [11.072146 11.765849 12.715532]
+  To target pressure: [11.11573763 11.81217166 12.76559322]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 256/4103:
+  From pressure: [11.115738 11.812172 12.765594]
+  To target pressure: [11.15932876 11.85849391 12.81565437]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 257/4103:
+  From pressure: [11.159328 11.858494 12.815655]
+  To target pressure: [11.20291989 11.90481615 12.86571552]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 258/4103:
+  From pressure: [11.20292  11.904816 12.865716]
+  To target pressure: [11.24651101 11.95113839 12.91577667]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 259/4103:
+  From pressure: [11.246511  11.9511385 12.915776 ]
+  To target pressure: [11.29010214 11.99746063 12.96583782]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 260/4103:
+  From pressure: [11.290102  11.99746   12.9658375]
+  To target pressure: [11.33369327 12.04378287 13.01589897]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 261/4103:
+  From pressure: [11.3336935 12.043783  13.015899 ]
+  To target pressure: [11.3772844  12.09010512 13.06596012]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 262/4103:
+  From pressure: [11.377284 12.090105 13.06596 ]
+  To target pressure: [11.42087553 12.13642736 13.11602127]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 263/4103:
+  From pressure: [11.420876 12.136427 13.116021]
+  To target pressure: [11.46446665 12.1827496  13.16608242]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 264/4103:
+  From pressure: [11.464467 12.18275  13.166082]
+  To target pressure: [11.50805778 12.22907184 13.21614357]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 265/4103:
+  From pressure: [11.508058 12.229072 13.216144]
+  To target pressure: [11.55164891 12.27539408 13.26620472]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 266/4103:
+  From pressure: [11.551649 12.275394 13.266205]
+  To target pressure: [11.59524004 12.32171632 13.31626587]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 267/4103:
+  From pressure: [11.59524  12.321716 13.316266]
+  To target pressure: [11.63883117 12.36803857 13.36632702]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 268/4103:
+  From pressure: [11.638831 12.368038 13.366327]
+  To target pressure: [11.68242229 12.41436081 13.41638817]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 269/4103:
+  From pressure: [11.682423  12.414361  13.4163885]
+  To target pressure: [11.72601342 12.46068305 13.46644932]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 270/4103:
+  From pressure: [11.726013 12.460683 13.46645 ]
+  To target pressure: [11.76960455 12.50700529 13.51651047]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 271/4103:
+  From pressure: [11.769605 12.507006 13.51651 ]
+  To target pressure: [11.81319568 12.55332753 13.56657162]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 272/4103:
+  From pressure: [11.813195 12.553328 13.566571]
+  To target pressure: [11.85678681 12.59964978 13.61663277]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 273/4103:
+  From pressure: [11.856787 12.599649 13.616632]
+  To target pressure: [11.90037793 12.64597202 13.66669392]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 274/4103:
+  From pressure: [11.900378 12.645972 13.666694]
+  To target pressure: [11.94396906 12.69229426 13.71675507]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 275/4103:
+  From pressure: [11.943969 12.692294 13.716755]
+  To target pressure: [11.98756019 12.7386165  13.76681622]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 276/4103:
+  From pressure: [11.98756  12.738617 13.766816]
+  To target pressure: [12.03115132 12.78493874 13.81687737]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 277/4103:
+  From pressure: [12.031152 12.784939 13.816877]
+  To target pressure: [12.07474245 12.83126098 13.86693852]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 278/4103:
+  From pressure: [12.074742 12.831261 13.866939]
+  To target pressure: [12.11833357 12.87758323 13.91699967]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 279/4103:
+  From pressure: [12.118334  12.8775835 13.917    ]
+  To target pressure: [12.1619247  12.92390547 13.96706082]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 280/4103:
+  From pressure: [12.161924 12.923905 13.967061]
+  To target pressure: [12.20551583 12.97022771 14.01712197]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 281/4103:
+  From pressure: [12.205516 12.970227 14.017122]
+  To target pressure: [12.24910696 13.01654995 14.06718312]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 282/4103:
+  From pressure: [12.249107  13.01655   14.0671835]
+  To target pressure: [12.29269809 13.06287219 14.11724427]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 283/4103:
+  From pressure: [12.292698 13.062872 14.117245]
+  To target pressure: [12.33628921 13.10919444 14.16730542]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 284/4103:
+  From pressure: [12.336289 13.109195 14.167305]
+  To target pressure: [12.37988034 13.15551668 14.21736657]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 285/4103:
+  From pressure: [12.37988  13.155517 14.217366]
+  To target pressure: [12.42347147 13.20183892 14.26742772]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 286/4103:
+  From pressure: [12.423471  13.2018385 14.267427 ]
+  To target pressure: [12.4670626  13.24816116 14.31748887]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 287/4103:
+  From pressure: [12.467063 13.248161 14.317489]
+  To target pressure: [12.51065372 13.2944834  14.36755002]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 288/4103:
+  From pressure: [12.5106535 13.294483  14.36755  ]
+  To target pressure: [12.55424485 13.34080564 14.41761117]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 289/4103:
+  From pressure: [12.554245 13.340806 14.417611]
+  To target pressure: [12.59783598 13.38712789 14.46767232]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 290/4103:
+  From pressure: [12.597836 13.387128 14.467672]
+  To target pressure: [12.64142711 13.43345013 14.51773347]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 291/4103:
+  From pressure: [12.641427 13.43345  14.517734]
+  To target pressure: [12.68501824 13.47977237 14.56779462]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 292/4103:
+  From pressure: [12.685019 13.479773 14.567795]
+  To target pressure: [12.72860936 13.52609461 14.61785577]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 293/4103:
+  From pressure: [12.728609 13.526094 14.617856]
+  To target pressure: [12.77220049 13.57241685 14.66791692]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 294/4103:
+  From pressure: [12.772201 13.572417 14.667917]
+  To target pressure: [12.81579162 13.6187391  14.71797807]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 295/4103:
+  From pressure: [12.815792  13.618739  14.7179785]
+  To target pressure: [12.85938275 13.66506134 14.76803922]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 296/4103:
+  From pressure: [12.859383 13.665061 14.768039]
+  To target pressure: [12.90297388 13.71138358 14.81810037]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 297/4103:
+  From pressure: [12.902974 13.711384 14.8181  ]
+  To target pressure: [12.946565   13.75770582 14.86816152]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 298/4103:
+  From pressure: [12.946565 13.757706 14.868161]
+  To target pressure: [12.99015613 13.80402806 14.91822267]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 299/4103:
+  From pressure: [12.990156  13.8040285 14.918222 ]
+  To target pressure: [13.03374726 13.8503503  14.96828382]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 300/4103:
+  From pressure: [13.033748 13.85035  14.968284]
+  To target pressure: [13.07733839 13.89667255 15.01834497]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 300/4103 steps (7.3%) - Elapsed: 621.8s
+
+Simulating step 301/4103:
+  From pressure: [13.077338 13.896672 15.018345]
+  To target pressure: [13.12092952 13.94299479 15.06840612]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 302/4103:
+  From pressure: [13.12093  13.942995 15.068406]
+  To target pressure: [13.16452064 13.98931703 15.11846727]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 303/4103:
+  From pressure: [13.16452  13.989317 15.118467]
+  To target pressure: [13.20811177 14.03563927 15.16852842]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 304/4103:
+  From pressure: [13.208112 14.035639 15.168529]
+  To target pressure: [13.2517029  14.08196151 15.21858957]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 305/4103:
+  From pressure: [13.251703 14.081962 15.21859 ]
+  To target pressure: [13.29529403 14.12828376 15.26865072]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 306/4103:
+  From pressure: [13.295294  14.1282835 15.268651 ]
+  To target pressure: [13.33888516 14.174606   15.31871187]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 307/4103:
+  From pressure: [13.338885 14.174606 15.318712]
+  To target pressure: [13.38247628 14.22092824 15.36877302]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 308/4103:
+  From pressure: [13.382476 14.220928 15.368773]
+  To target pressure: [13.42606741 14.26725048 15.41883417]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 309/4103:
+  From pressure: [13.426067 14.26725  15.418834]
+  To target pressure: [13.46965854 14.31357272 15.46889532]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 310/4103:
+  From pressure: [13.469659 14.313573 15.468895]
+  To target pressure: [13.51324967 14.35989496 15.51895646]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 311/4103:
+  From pressure: [13.513249 14.359895 15.518956]
+  To target pressure: [13.5568408  14.40621721 15.56901761]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 312/4103:
+  From pressure: [13.556841 14.406218 15.569017]
+  To target pressure: [13.60043192 14.45253945 15.61907876]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 313/4103:
+  From pressure: [13.600432 14.452539 15.619079]
+  To target pressure: [13.64402305 14.49886169 15.66913991]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 314/4103:
+  From pressure: [13.644023 14.498861 15.66914 ]
+  To target pressure: [13.68761418 14.54518393 15.71920106]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 315/4103:
+  From pressure: [13.687614 14.545184 15.719201]
+  To target pressure: [13.73120531 14.59150617 15.76926221]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 316/4103:
+  From pressure: [13.731205 14.591506 15.769262]
+  To target pressure: [13.77479644 14.63782842 15.81932336]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 317/4103:
+  From pressure: [13.7747965 14.637829  15.819324 ]
+  To target pressure: [13.81838756 14.68415066 15.86938451]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 318/4103:
+  From pressure: [13.818388 14.684151 15.869385]
+  To target pressure: [13.86197869 14.7304729  15.91944566]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 319/4103:
+  From pressure: [13.861979 14.730473 15.919446]
+  To target pressure: [13.90556982 14.77679514 15.96950681]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 320/4103:
+  From pressure: [13.90557  14.776795 15.969507]
+  To target pressure: [13.94916095 14.82311738 16.01956796]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 321/4103:
+  From pressure: [13.949161 14.823117 16.019567]
+  To target pressure: [13.99275208 14.86943962 16.06962911]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 322/4103:
+  From pressure: [13.992752 14.86944  16.06963 ]
+  To target pressure: [14.0363432  14.91576187 16.11969026]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 323/4103:
+  From pressure: [14.036344 14.915762 16.11969 ]
+  To target pressure: [14.07993433 14.96208411 16.16975141]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 324/4103:
+  From pressure: [14.079934 14.962084 16.169752]
+  To target pressure: [14.12352546 15.00840635 16.21981256]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 325/4103:
+  From pressure: [14.123526 15.008407 16.219812]
+  To target pressure: [14.16711659 15.05472859 16.26987371]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 326/4103:
+  From pressure: [14.167116  15.0547285 16.269875 ]
+  To target pressure: [14.21070772 15.10105083 16.31993486]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 327/4103:
+  From pressure: [14.210708 15.10105  16.319935]
+  To target pressure: [14.25429884 15.14737308 16.36999601]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 328/4103:
+  From pressure: [14.254299 15.147373 16.369995]
+  To target pressure: [14.29788997 15.19369532 16.42005716]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 329/4103:
+  From pressure: [14.29789  15.193695 16.420057]
+  To target pressure: [14.3414811  15.24001756 16.47011831]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 330/4103:
+  From pressure: [14.341481 15.240018 16.470118]
+  To target pressure: [14.38507223 15.2863398  16.52017946]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 331/4103:
+  From pressure: [14.385072 15.28634  16.52018 ]
+  To target pressure: [14.42866336 15.33266204 16.57024061]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 332/4103:
+  From pressure: [14.428663 15.332662 16.57024 ]
+  To target pressure: [14.47225448 15.37898428 16.62030176]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 333/4103:
+  From pressure: [14.472255 15.378984 16.620302]
+  To target pressure: [14.51584561 15.42530653 16.67036291]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 334/4103:
+  From pressure: [14.515845 15.425306 16.670362]
+  To target pressure: [14.55943674 15.47162877 16.72042406]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 335/4103:
+  From pressure: [14.559437 15.471629 16.720425]
+  To target pressure: [14.60302787 15.51795101 16.77048521]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 336/4103:
+  From pressure: [14.603028 15.517951 16.770485]
+  To target pressure: [14.646619   15.56427325 16.82054636]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 337/4103:
+  From pressure: [14.646619 15.564273 16.820547]
+  To target pressure: [14.69021012 15.61059549 16.87060751]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 338/4103:
+  From pressure: [14.69021  15.610596 16.870607]
+  To target pressure: [14.73380125 15.65691774 16.92066866]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 339/4103:
+  From pressure: [14.733801 15.656918 16.92067 ]
+  To target pressure: [14.77739238 15.70323998 16.97072981]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 340/4103:
+  From pressure: [14.777392 15.70324  16.97073 ]
+  To target pressure: [14.82098351 15.74956222 17.02079096]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 341/4103:
+  From pressure: [14.820984 15.749562 17.02079 ]
+  To target pressure: [14.86457463 15.79588446 17.07085211]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 342/4103:
+  From pressure: [14.864574 15.795884 17.070852]
+  To target pressure: [14.90816576 15.8422067  17.12091326]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 343/4103:
+  From pressure: [14.908166 15.842207 17.120913]
+  To target pressure: [14.95175689 15.88852894 17.17097441]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 344/4103:
+  From pressure: [14.9517565 15.888529  17.170975 ]
+  To target pressure: [14.99534802 15.93485119 17.22103556]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 345/4103:
+  From pressure: [14.995348 15.934852 17.221035]
+  To target pressure: [15.03893915 15.98117343 17.27109671]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 346/4103:
+  From pressure: [15.038939  15.9811735 17.271097 ]
+  To target pressure: [15.08253027 16.02749567 17.32115786]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 347/4103:
+  From pressure: [15.08253  16.027496 17.321157]
+  To target pressure: [15.1261214  16.07381791 17.37121901]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 348/4103:
+  From pressure: [15.1261215 16.073818  17.37122  ]
+  To target pressure: [15.16971253 16.12014015 17.42128016]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 349/4103:
+  From pressure: [15.169712 16.12014  17.42128 ]
+  To target pressure: [15.21330366 16.1664624  17.47134131]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 350/4103:
+  From pressure: [15.213304 16.166462 17.471342]
+  To target pressure: [15.25689479 16.21278464 17.52140246]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 350/4103 steps (8.5%) - Elapsed: 716.1s
+
+Simulating step 351/4103:
+  From pressure: [15.256895 16.212784 17.521402]
+  To target pressure: [15.30048591 16.25910688 17.57146361]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 352/4103:
+  From pressure: [15.300486 16.259108 17.571465]
+  To target pressure: [15.34407704 16.30542912 17.62152476]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 353/4103:
+  From pressure: [15.344077 16.30543  17.621525]
+  To target pressure: [15.38766817 16.35175136 17.67158591]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 354/4103:
+  From pressure: [15.387669 16.351751 17.671585]
+  To target pressure: [15.4312593  16.3980736  17.72164706]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 355/4103:
+  From pressure: [15.431259 16.398073 17.721647]
+  To target pressure: [15.47485043 16.44439585 17.77170821]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 356/4103:
+  From pressure: [15.474851 16.444395 17.771708]
+  To target pressure: [15.51844155 16.49071809 17.82176936]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 357/4103:
+  From pressure: [15.518441 16.490719 17.82177 ]
+  To target pressure: [15.56203268 16.53704033 17.87183051]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 358/4103:
+  From pressure: [15.562033 16.53704  17.87183 ]
+  To target pressure: [15.60562381 16.58336257 17.92189166]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 359/4103:
+  From pressure: [15.605624 16.583363 17.921892]
+  To target pressure: [15.64921494 16.62968481 17.97195281]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 360/4103:
+  From pressure: [15.649215 16.629684 17.971952]
+  To target pressure: [15.69280607 16.67600706 18.02201396]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 361/4103:
+  From pressure: [15.692806 16.676006 18.022015]
+  To target pressure: [15.73639719 16.7223293  18.07207511]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 362/4103:
+  From pressure: [15.736397 16.72233  18.072075]
+  To target pressure: [15.77998832 16.76865154 18.12213626]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 363/4103:
+  From pressure: [15.779988 16.768652 18.122137]
+  To target pressure: [15.82357945 16.81497378 18.17219741]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 364/4103:
+  From pressure: [15.82358  16.814974 18.172197]
+  To target pressure: [15.86717058 16.86129602 18.22225856]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 365/4103:
+  From pressure: [15.86717  16.861296 18.222258]
+  To target pressure: [15.91076171 16.90761826 18.27231971]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 366/4103:
+  From pressure: [15.910762 16.907618 18.27232 ]
+  To target pressure: [15.95435283 16.95394051 18.32238086]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 367/4103:
+  From pressure: [15.954352 16.953941 18.32238 ]
+  To target pressure: [15.99794396 17.00026275 18.37244201]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 368/4103:
+  From pressure: [15.997944 17.000263 18.372442]
+  To target pressure: [16.04153509 17.04658499 18.42250316]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 369/4103:
+  From pressure: [16.041534 17.046585 18.422503]
+  To target pressure: [16.08512622 17.09290723 18.47256431]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 370/4103:
+  From pressure: [16.085127 17.092907 18.472565]
+  To target pressure: [16.12871735 17.13922947 18.52262546]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 371/4103:
+  From pressure: [16.128717 17.139229 18.522625]
+  To target pressure: [16.17230847 17.18555172 18.57268661]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 372/4103:
+  From pressure: [16.172308 17.185553 18.572687]
+  To target pressure: [16.2158996  17.23187396 18.62274776]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 373/4103:
+  From pressure: [16.2159   17.231874 18.622747]
+  To target pressure: [16.25949073 17.2781962  18.67280891]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 374/4103:
+  From pressure: [16.259491 17.278196 18.67281 ]
+  To target pressure: [16.30308186 17.32451844 18.72287006]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 375/4103:
+  From pressure: [16.303082 17.324518 18.72287 ]
+  To target pressure: [16.34667299 17.37084068 18.77293121]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 376/4103:
+  From pressure: [16.346672 17.37084  18.772932]
+  To target pressure: [16.39026411 17.41716292 18.82299236]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 377/4103:
+  From pressure: [16.390265 17.417164 18.822992]
+  To target pressure: [16.43385524 17.46348517 18.87305351]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 378/4103:
+  From pressure: [16.433855 17.463486 18.873053]
+  To target pressure: [16.47744637 17.50980741 18.92311466]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 379/4103:
+  From pressure: [16.477446 17.509808 18.923115]
+  To target pressure: [16.5210375  17.55612965 18.97317581]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 380/4103:
+  From pressure: [16.521038 17.55613  18.973175]
+  To target pressure: [16.56462863 17.60245189 19.02323696]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 381/4103:
+  From pressure: [16.564629 17.602451 19.023237]
+  To target pressure: [16.60821975 17.64877413 19.07329811]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 382/4103:
+  From pressure: [16.60822  17.648773 19.073298]
+  To target pressure: [16.65181088 17.69509638 19.12335926]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 383/4103:
+  From pressure: [16.651812 17.695097 19.12336 ]
+  To target pressure: [16.69540201 17.74141862 19.17342041]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 384/4103:
+  From pressure: [16.695402 17.741419 19.17342 ]
+  To target pressure: [16.73899314 17.78774086 19.22348156]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 385/4103:
+  From pressure: [16.738993 17.78774  19.223482]
+  To target pressure: [16.78258427 17.8340631  19.27354271]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 386/4103:
+  From pressure: [16.782585 17.834063 19.273542]
+  To target pressure: [16.82617539 17.88038534 19.32360386]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 387/4103:
+  From pressure: [16.826176 17.880384 19.323605]
+  To target pressure: [16.86976652 17.92670758 19.37366501]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 388/4103:
+  From pressure: [16.869766 17.926708 19.373665]
+  To target pressure: [16.91335765 17.97302983 19.42372616]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 389/4103:
+  From pressure: [16.913357 17.97303  19.423727]
+  To target pressure: [16.95694878 18.01935207 19.47378731]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 390/4103:
+  From pressure: [16.95695  18.019352 19.473787]
+  To target pressure: [17.0005399  18.06567431 19.52384846]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 391/4103:
+  From pressure: [17.00054  18.065674 19.523848]
+  To target pressure: [17.04413103 18.11199655 19.57390961]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 392/4103:
+  From pressure: [17.04413  18.111996 19.57391 ]
+  To target pressure: [17.08772216 18.15831879 19.62397076]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 393/4103:
+  From pressure: [17.087723 18.15832  19.62397 ]
+  To target pressure: [17.13131329 18.20464104 19.67403191]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 394/4103:
+  From pressure: [17.131313 18.204641 19.674032]
+  To target pressure: [17.17490442 18.25096328 19.72409306]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 395/4103:
+  From pressure: [17.174904 18.250963 19.724092]
+  To target pressure: [17.21849554 18.29728552 19.77415421]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 396/4103:
+  From pressure: [17.218496 18.297285 19.774155]
+  To target pressure: [17.26208667 18.34360776 19.82421536]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 397/4103:
+  From pressure: [17.262087 18.343607 19.824215]
+  To target pressure: [17.3056778  18.38993    19.87427651]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 398/4103:
+  From pressure: [17.305677 18.38993  19.874277]
+  To target pressure: [17.34926893 18.43625224 19.92433766]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 399/4103:
+  From pressure: [17.34927  18.436253 19.924337]
+  To target pressure: [17.39286006 18.48257449 19.9743988 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 400/4103:
+  From pressure: [17.39286  18.482574 19.9744  ]
+  To target pressure: [17.43645118 18.52889673 20.02445995]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 400/4103 steps (9.7%) - Elapsed: 811.3s
+
+Simulating step 401/4103:
+  From pressure: [17.436451 18.528896 20.02446 ]
+  To target pressure: [17.48004231 18.57521897 20.0745211 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 402/4103:
+  From pressure: [17.480042 18.575218 20.074522]
+  To target pressure: [17.52363344 18.62154121 20.12458225]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 403/4103:
+  From pressure: [17.523634 18.621542 20.124582]
+  To target pressure: [17.56722457 18.66786345 20.1746434 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 404/4103:
+  From pressure: [17.567225 18.667864 20.174643]
+  To target pressure: [17.6108157  18.7141857  20.22470455]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 405/4103:
+  From pressure: [17.610815 18.714186 20.224705]
+  To target pressure: [17.65440682 18.76050794 20.2747657 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 406/4103:
+  From pressure: [17.654408 18.760508 20.274765]
+  To target pressure: [17.69799795 18.80683018 20.32482685]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 407/4103:
+  From pressure: [17.697998 18.80683  20.324827]
+  To target pressure: [17.74158908 18.85315242 20.374888  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 408/4103:
+  From pressure: [17.741589 18.853153 20.374887]
+  To target pressure: [17.78518021 18.89947466 20.42494915]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 409/4103:
+  From pressure: [17.785181 18.899475 20.42495 ]
+  To target pressure: [17.82877134 18.9457969  20.4750103 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 410/4103:
+  From pressure: [17.828772 18.945797 20.47501 ]
+  To target pressure: [17.87236246 18.99211915 20.52507145]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 411/4103:
+  From pressure: [17.872362 18.992119 20.525072]
+  To target pressure: [17.91595359 19.03844139 20.5751326 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 412/4103:
+  From pressure: [17.915953 19.03844  20.575132]
+  To target pressure: [17.95954472 19.08476363 20.62519375]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 413/4103:
+  From pressure: [17.959545 19.084764 20.625195]
+  To target pressure: [18.00313585 19.13108587 20.6752549 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 414/4103:
+  From pressure: [18.003136 19.131086 20.675255]
+  To target pressure: [18.04672698 19.17740811 20.72531605]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 415/4103:
+  From pressure: [18.046726 19.177408 20.725317]
+  To target pressure: [18.0903181  19.22373036 20.7753772 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 416/4103:
+  From pressure: [18.090319 19.22373  20.775377]
+  To target pressure: [18.13390923 19.2700526  20.82543835]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 417/4103:
+  From pressure: [18.13391  19.270052 20.825438]
+  To target pressure: [18.17750036 19.31637484 20.8754995 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 418/4103:
+  From pressure: [18.1775   19.316376 20.8755  ]
+  To target pressure: [18.22109149 19.36269708 20.92556065]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 419/4103:
+  From pressure: [18.221092 19.362698 20.92556 ]
+  To target pressure: [18.26468262 19.40901932 20.9756218 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 420/4103:
+  From pressure: [18.264683 19.40902  20.975622]
+  To target pressure: [18.30827374 19.45534156 21.02568295]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 421/4103:
+  From pressure: [18.308273 19.455341 21.025682]
+  To target pressure: [18.35186487 19.50166381 21.0757441 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 422/4103:
+  From pressure: [18.351866 19.501663 21.075745]
+  To target pressure: [18.395456   19.54798605 21.12580525]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 423/4103:
+  From pressure: [18.395456 19.547987 21.125805]
+  To target pressure: [18.43904713 19.59430829 21.1758664 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 424/4103:
+  From pressure: [18.439047 19.594309 21.175867]
+  To target pressure: [18.48263826 19.64063053 21.22592755]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 425/4103:
+  From pressure: [18.482637 19.64063  21.225927]
+  To target pressure: [18.52622938 19.68695277 21.2759887 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 426/4103:
+  From pressure: [18.52623  19.686953 21.27599 ]
+  To target pressure: [18.56982051 19.73327502 21.32604985]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 427/4103:
+  From pressure: [18.56982  19.733274 21.32605 ]
+  To target pressure: [18.61341164 19.77959726 21.376111  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 428/4103:
+  From pressure: [18.61341  19.779596 21.37611 ]
+  To target pressure: [18.65700277 19.8259195  21.42617215]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 429/4103:
+  From pressure: [18.657003 19.82592  21.426172]
+  To target pressure: [18.7005939  19.87224174 21.4762333 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 430/4103:
+  From pressure: [18.700594 19.872242 21.476233]
+  To target pressure: [18.74418502 19.91856398 21.52629445]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 431/4103:
+  From pressure: [18.744184 19.918564 21.526295]
+  To target pressure: [18.78777615 19.96488622 21.5763556 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 432/4103:
+  From pressure: [18.787777 19.964886 21.576355]
+  To target pressure: [18.83136728 20.01120847 21.62641675]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 433/4103:
+  From pressure: [18.831367 20.011208 21.626417]
+  To target pressure: [18.87495841 20.05753071 21.6764779 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 434/4103:
+  From pressure: [18.874958 20.057531 21.676477]
+  To target pressure: [18.91854954 20.10385295 21.72653905]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 435/4103:
+  From pressure: [18.918549 20.103853 21.72654 ]
+  To target pressure: [18.96214066 20.15017519 21.7766002 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 436/4103:
+  From pressure: [18.962141 20.150175 21.7766  ]
+  To target pressure: [19.00573179 20.19649743 21.82666135]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 437/4103:
+  From pressure: [19.005732 20.196497 21.826662]
+  To target pressure: [19.04932292 20.24281968 21.8767225 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 438/4103:
+  From pressure: [19.049322 20.242819 21.876722]
+  To target pressure: [19.09291405 20.28914192 21.92678365]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 439/4103:
+  From pressure: [19.092915 20.289143 21.926785]
+  To target pressure: [19.13650518 20.33546416 21.9768448 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 440/4103:
+  From pressure: [19.136505 20.335464 21.976845]
+  To target pressure: [19.1800963  20.3817864  22.02690595]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 441/4103:
+  From pressure: [19.180096 20.381786 22.026905]
+  To target pressure: [19.22368743 20.42810864 22.0769671 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 442/4103:
+  From pressure: [19.223688 20.428108 22.076967]
+  To target pressure: [19.26727856 20.47443088 22.12702825]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 443/4103:
+  From pressure: [19.267279 20.47443  22.127028]
+  To target pressure: [19.31086969 20.52075313 22.1770894 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 444/4103:
+  From pressure: [19.31087  20.520754 22.17709 ]
+  To target pressure: [19.35446081 20.56707537 22.22715055]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 445/4103:
+  From pressure: [19.354462 20.567076 22.22715 ]
+  To target pressure: [19.39805194 20.61339761 22.2772117 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 446/4103:
+  From pressure: [19.398052 20.613398 22.277212]
+  To target pressure: [19.44164307 20.65971985 22.32727285]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 447/4103:
+  From pressure: [19.441643 20.65972  22.327272]
+  To target pressure: [19.4852342  20.70604209 22.377334  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 448/4103:
+  From pressure: [19.485233 20.706041 22.377335]
+  To target pressure: [19.52882533 20.75236434 22.42739515]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 449/4103:
+  From pressure: [19.528826 20.752365 22.427395]
+  To target pressure: [19.57241645 20.79868658 22.4774563 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 450/4103:
+  From pressure: [19.572416 20.798687 22.477457]
+  To target pressure: [19.61600758 20.84500882 22.52751745]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 450/4103 steps (11.0%) - Elapsed: 903.6s
+
+Simulating step 451/4103:
+  From pressure: [19.616007 20.845009 22.527517]
+  To target pressure: [19.65959871 20.89133106 22.5775786 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 452/4103:
+  From pressure: [19.6596  20.89133 22.57758]
+  To target pressure: [19.70318984 20.9376533  22.62763975]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 453/4103:
+  From pressure: [19.70319  20.937653 22.62764 ]
+  To target pressure: [19.74678097 20.98397554 22.6777009 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 454/4103:
+  From pressure: [19.74678  20.983976 22.6777  ]
+  To target pressure: [19.79037209 21.03029779 22.72776205]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 455/4103:
+  From pressure: [19.790373 21.030298 22.727762]
+  To target pressure: [19.83396322 21.07662003 22.7778232 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 456/4103:
+  From pressure: [19.833963 21.07662  22.777822]
+  To target pressure: [19.87755435 21.12294227 22.82788435]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 457/4103:
+  From pressure: [19.877554 21.122942 22.827885]
+  To target pressure: [19.92114548 21.16926451 22.8779455 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 458/4103:
+  From pressure: [19.921146 21.169264 22.877945]
+  To target pressure: [19.96473661 21.21558675 22.92800665]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 459/4103:
+  From pressure: [19.964737 21.215588 22.928007]
+  To target pressure: [20.00832773 21.261909   22.9780678 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 460/4103:
+  From pressure: [20.008327 21.26191  22.978067]
+  To target pressure: [20.05191886 21.30823124 23.02812895]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 461/4103:
+  From pressure: [20.051918 21.308231 23.02813 ]
+  To target pressure: [20.09550999 21.35455348 23.0781901 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 462/4103:
+  From pressure: [20.09551  21.354553 23.07819 ]
+  To target pressure: [20.13910112 21.40087572 23.12825125]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 463/4103:
+  From pressure: [20.139101 21.400875 23.128252]
+  To target pressure: [20.18269225 21.44719796 23.1783124 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 464/4103:
+  From pressure: [20.182692 21.447199 23.178312]
+  To target pressure: [20.22628337 21.4935202  23.22837355]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 465/4103:
+  From pressure: [20.226284 21.49352  23.228374]
+  To target pressure: [20.2698745  21.53984245 23.2784347 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 466/4103:
+  From pressure: [20.269875 21.539843 23.278435]
+  To target pressure: [20.31346563 21.58616469 23.32849585]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 467/4103:
+  From pressure: [20.313465 21.586164 23.328495]
+  To target pressure: [20.35705676 21.63248693 23.378557  ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 468/4103:
+  From pressure: [20.357058 21.632486 23.378557]
+  To target pressure: [20.40064789 21.67880917 23.42861815]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 469/4103:
+  From pressure: [20.400648 21.67881  23.428617]
+  To target pressure: [20.44423901 21.72513141 23.4786793 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 470/4103:
+  From pressure: [20.444239 21.725132 23.47868 ]
+  To target pressure: [20.48783014 21.77145366 23.52874045]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 471/4103:
+  From pressure: [20.48783  21.771454 23.52874 ]
+  To target pressure: [20.53142127 21.8177759  23.5788016 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 472/4103:
+  From pressure: [20.531422 21.817776 23.578802]
+  To target pressure: [20.5750124  21.86409814 23.62886275]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 473/4103:
+  From pressure: [20.575012 21.864098 23.628862]
+  To target pressure: [20.61860353 21.91042038 23.6789239 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 474/4103:
+  From pressure: [20.618603 21.91042  23.678925]
+  To target pressure: [20.66219465 21.95674262 23.72898505]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 475/4103:
+  From pressure: [20.662195 21.956743 23.728985]
+  To target pressure: [20.70578578 22.00306486 23.7790462 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 476/4103:
+  From pressure: [20.705786 22.003065 23.779047]
+  To target pressure: [20.74937691 22.04938711 23.82910735]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 477/4103:
+  From pressure: [20.749376 22.049387 23.829107]
+  To target pressure: [20.79296804 22.09570935 23.8791685 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 478/4103:
+  From pressure: [20.792969 22.095709 23.879168]
+  To target pressure: [20.83655917 22.14203159 23.92922965]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 479/4103:
+  From pressure: [20.83656 22.14203 23.92923]
+  To target pressure: [20.88015029 22.18835383 23.9792908 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 480/4103:
+  From pressure: [20.88015  22.188354 23.97929 ]
+  To target pressure: [20.92374142 22.23467607 24.02935195]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 481/4103:
+  From pressure: [20.923742 22.234676 24.029352]
+  To target pressure: [20.96733255 22.28099832 24.0794131 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 482/4103:
+  From pressure: [20.967333 22.280998 24.079412]
+  To target pressure: [21.01092368 22.32732056 24.12947425]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 483/4103:
+  From pressure: [21.010923 22.32732  24.129475]
+  To target pressure: [21.05451481 22.3736428  24.1795354 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 484/4103:
+  From pressure: [21.054514 22.373642 24.179535]
+  To target pressure: [21.09810593 22.41996504 24.22959655]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 485/4103:
+  From pressure: [21.098106 22.419966 24.229597]
+  To target pressure: [21.14169706 22.46628728 24.2796577 ]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 486/4103:
+  From pressure: [21.141697 22.466288 24.279657]
+  To target pressure: [21.18528819 22.51260952 24.32971885]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 487/4103:
+  From pressure: [21.185287 22.51261  24.32972 ]
+  To target pressure: [21.22887932 22.55893177 24.37977999]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 488/4103:
+  From pressure: [21.22888  22.558931 24.37978 ]
+  To target pressure: [21.27247045 22.60525401 24.42984114]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 489/4103:
+  From pressure: [21.27247  22.605253 24.429842]
+  To target pressure: [21.31606157 22.65157625 24.47990229]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 490/4103:
+  From pressure: [21.316061 22.651577 24.479902]
+  To target pressure: [21.3596527  22.69789849 24.52996344]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 491/4103:
+  From pressure: [21.359653 22.697899 24.529963]
+  To target pressure: [21.40324383 22.74422073 24.58002459]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 492/4103:
+  From pressure: [21.403244 22.74422  24.580025]
+  To target pressure: [21.44683496 22.79054298 24.63008574]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 493/4103:
+  From pressure: [21.446835 22.790543 24.630085]
+  To target pressure: [21.49042609 22.83686522 24.68014689]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 494/4103:
+  From pressure: [21.490427 22.836864 24.680147]
+  To target pressure: [21.53401721 22.88318746 24.73020804]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 495/4103:
+  From pressure: [21.534018 22.883188 24.730207]
+  To target pressure: [21.57760834 22.9295097  24.78026919]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 496/4103:
+  From pressure: [21.577608 22.92951  24.78027 ]
+  To target pressure: [21.62119947 22.97583194 24.83033034]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 497/4103:
+  From pressure: [21.621199 22.975832 24.83033 ]
+  To target pressure: [21.6647906  23.02215418 24.88039149]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 498/4103:
+  From pressure: [21.664791 23.022154 24.880392]
+  To target pressure: [21.70838172 23.06847643 24.93045264]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 499/4103:
+  From pressure: [21.708382 23.068476 24.930452]
+  To target pressure: [21.75197285 23.11479867 24.98051379]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 500/4103:
+  From pressure: [21.751972 23.1148   24.980515]
+  To target pressure: [21.79556398 23.16112091 25.03057494]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+Progress: 500/4103 steps (12.2%) - Elapsed: 993.1s
+
+Simulating step 501/4103:
+  From pressure: [21.795565 23.161121 25.030575]
+  To target pressure: [21.83915511 23.20744315 25.08063609]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 502/4103:
+  From pressure: [21.839155 23.207443 25.080637]
+  To target pressure: [21.88274624 23.25376539 25.13069724]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 503/4103:
+  From pressure: [21.882746 23.253765 25.130697]
+  To target pressure: [21.92633736 23.30008764 25.18075839]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 504/4103:
+  From pressure: [21.926338 23.300087 25.180758]
+  To target pressure: [21.96992849 23.34640988 25.23081954]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 505/4103:
+  From pressure: [21.969929 23.34641  25.23082 ]
+  To target pressure: [22.01351962 23.39273212 25.28088069]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 506/4103:
+  From pressure: [22.01352  23.392733 25.28088 ]
+  To target pressure: [22.05711075 23.43905436 25.33094184]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 507/4103:
+  From pressure: [22.05711  23.439054 25.330942]
+  To target pressure: [22.10070188 23.4853766  25.38100299]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 508/4103:
+  From pressure: [22.100702 23.485376 25.381002]
+  To target pressure: [22.144293   23.53169884 25.43106414]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 509/4103:
+  From pressure: [22.144293 23.531698 25.431065]
+  To target pressure: [22.18788413 23.57802109 25.48112529]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 510/4103:
+  From pressure: [22.187883 23.578022 25.481125]
+  To target pressure: [22.23147526 23.62434333 25.53118644]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 511/4103:
+  From pressure: [22.231476 23.624344 25.531187]
+  To target pressure: [22.27506639 23.67066557 25.58124759]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 512/4103:
+  From pressure: [22.275066 23.670666 25.581247]
+  To target pressure: [22.31865752 23.71698781 25.63130874]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 513/4103:
+  From pressure: [22.318657 23.716988 25.63131 ]
+  To target pressure: [22.36224864 23.76331005 25.68136989]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 514/4103:
+  From pressure: [22.36225 23.76331 25.68137]
+  To target pressure: [22.40583977 23.8096323  25.73143104]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 515/4103:
+  From pressure: [22.40584  23.809631 25.731432]
+  To target pressure: [22.4494309  23.85595454 25.78149219]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 516/4103:
+  From pressure: [22.44943  23.855955 25.781492]
+  To target pressure: [22.49302203 23.90227678 25.83155334]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 517/4103:
+  From pressure: [22.493023 23.902277 25.831553]
+  To target pressure: [22.53661316 23.94859902 25.88161449]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 518/4103:
+  From pressure: [22.536613 23.948599 25.881615]
+  To target pressure: [22.58020428 23.99492126 25.93167564]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 519/4103:
+  From pressure: [22.580204 23.99492  25.931675]
+  To target pressure: [22.62379541 24.0412435  25.98173679]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 520/4103:
+  From pressure: [22.623795 24.041243 25.981737]
+  To target pressure: [22.66738654 24.08756575 26.03179794]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 521/4103:
+  From pressure: [22.667387 24.087566 26.031797]
+  To target pressure: [22.71097767 24.13388799 26.08185909]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 522/4103:
+  From pressure: [22.710978 24.133888 26.08186 ]
+  To target pressure: [22.7545688  24.18021023 26.13192024]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 523/4103:
+  From pressure: [22.754568 24.18021  26.13192 ]
+  To target pressure: [22.79815992 24.22653247 26.18198139]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 524/4103:
+  From pressure: [22.79816  24.226532 26.181982]
+  To target pressure: [22.84175105 24.27285471 26.23204254]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 525/4103:
+  From pressure: [22.841751 24.272854 26.232042]
+  To target pressure: [22.88534218 24.31917696 26.28210369]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 526/4103:
+  From pressure: [22.885342 24.319178 26.282104]
+  To target pressure: [22.92893331 24.3654992  26.33216484]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 527/4103:
+  From pressure: [22.928934 24.3655   26.332165]
+  To target pressure: [22.97252444 24.41182144 26.38222599]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 528/4103:
+  From pressure: [22.972525 24.411821 26.382227]
+  To target pressure: [23.01611556 24.45814368 26.43228714]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
+
+Simulating step 529/4103:
+  From pressure: [23.016115 24.458143 26.432287]
+  To target pressure: [23.05970669 24.50446592 26.48234829]
+  Xi_star: [1.640484,-2.121691,0,0,0,1] (constant)
+  Using n_steps = 10 (previous solution as initial guess)
